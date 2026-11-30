@@ -14,7 +14,10 @@ and slides into ordinary sentences wherever "Monday" would go:
 import os
 import sys
 
-WORD = "Onset"
+# "Onset" is built from its two halves: "On" + "set" — the week setting in,
+# the way the sun sets on the weekend. Spelling the construction out keeps
+# the word's meaning visible in the code instead of hiding it in one literal.
+WORD = "On" + "set"
 
 
 def main() -> int:
